@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novus Agency | Estratégia de Crescimento Digital</title>
+    <meta name="description" content="Agência de marketing digital baseada em Guimarães focada em estratégia, SEO, tráfego pago, branding e web design para empresas portuguesas.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e2e8f0'/><text x='50' y='68' font-family='Arial' font-size='50' font-weight='bold' fill='%23070709' text-anchor='middle'>N</text></svg>">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="glow-bg-cyan"></div>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Novus Agency</a>
+            <a href="#contacto" class="btn-sm">Falar Connosco</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="badge">Guimarães, Portugal • Foco Local</div>
+                <h1 class="hero-title">Estratégia que transforma negócios<br><span class="text-gradient">na vida real.</span></h1>
+                <p class="hero-subtitle">Somos o parceiro de crescimento digital para empresas que exigem excelência, da fundação da marca à performance de topo.</p>
+                
+                <div class="hero-actions">
+                    <a href="#contacto" class="btn btn-primary">Falar Connosco</a>
+                    <a href="#sobre" class="btn btn-secondary">Conhecer a Abordagem</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quem Somos -->
+        <section id="sobre" class="about">
+            <div class="container section-inner">
+                <h2 class="section-title reveal-item">A Nossa Visão</h2>
+                <div class="about-content">
+                    <p class="lead-text reveal-item">A Novus Agency nasce com um propósito claro: elevar a presença digital das empresas em Portugal. Sabemos que não bastam métricas e chavões superficiais; é precisa estratégia sólida e execução cirúrgica.</p>
+                    <p class="body-text reveal-item mt-4">Trabalhamos lado a lado com decisores para construir marcas relevantes e sustentáveis. Mais do que uma agência, somos parceiros de negócio focados no que realmente importa: crescimento sólido e a longo prazo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sócios -->
+        <section class="founders">
+            <div class="container">
+                <div class="grid-3">
+                    <div class="card interactive-hover reveal-item">
+                        <div class="founder-image bg-grad-1"></div>
+                        <h3 class="founder-name">Rui Teixeira</h3>
+                        <p class="founder-role">Estratégia & Operações</p>
+                        <p class="founder-quote">"O foco é alinhar a visão de negócio com uma execução implacável."</p>
+                    </div>
+                    <div class="card interactive-hover mt-md reveal-item">
+                        <div class="founder-image bg-grad-2"></div>
+                        <h3 class="founder-name">José Rodrigues</h3>
+                        <p class="founder-role">Performance & Growth</p>
+                        <p class="founder-quote">"Cada cêntimo investido tem de gerar retorno real, rastreável e escalável."</p>
+                    </div>
+                    <div class="card interactive-hover mt-lg reveal-item">
+                        <div class="founder-image bg-grad-3"></div>
+                        <h3 class="founder-name">José Correia</h3>
+                        <p class="founder-role">Design & Branding</p>
+                        <p class="founder-quote">"A perceção de valor corporativo constrói-se entre a estética refinada e a clareza do formato."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- O Que Fazemos -->
+        <section class="services">
+            <div class="container section-inner border-box reveal-item">
+                <h2 class="section-title">O Que Fazemos</h2>
+                <div class="services-list">
+                    <div class="service-row interactive-hover reveal-item">
+                        <div class="service-name">SEO</div>
+                        <div class="service-desc">Posicionamento consistente para dominar as pesquisas mais relevantes do seu setor e alcançar autoridade nas pesquisas.</div>
+                    </div>
+                    <div class="service-row interactive-hover reveal-item">
+                        <div class="service-name">Tráfego Pago</div>
+                        <div class="service-desc">Campanhas de precisão orientadas à conversão, desenhadas sem espaço para desperdício de orçamento e focadas no clique certo.</div>
+                    </div>
+                    <div class="service-row interactive-hover reveal-item">
+                        <div class="service-name">Branding</div>
+                        <div class="service-desc">Identidade visual marcante e um posicionamento estratégico que distinguem de imediato a sua marca da concorrência.</div>
+                    </div>
+                    <div class="service-row interactive-hover reveal-item">
+                        <div class="service-name">Conteúdo</div>
+                        <div class="service-desc">Comunicação estratégica e editorial que educa, atrai a sua audiência ideal e suporta todos os funis de conversão.</div>
+                    </div>
+                    <div class="service-row interactive-hover reveal-item">
+                        <div class="service-name">Websites e LPs</div>
+                        <div class="service-desc">Ativos digitais rápidos de alta performance, projetados inteiramente para impressionar visitantes e captar leads qualificadas.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Trabalhamos -->
+        <section class="workflow">
+            <div class="container">
+                <h2 class="section-title text-center reveal-item">A Nossa Abordagem</h2>
+                <div class="grid-4">
+                    <div class="step interactive-hover reveal-item">
+                        <div class="step-num">01.</div>
+                        <h4 class="step-title">Diagnóstico</h4>
+                        <p class="step-desc">Análise profunda do estado atual do seu negócio e mapeamento rigoroso das lacunas do mercado e da concorrência.</p>
+                    </div>
+                    <div class="step interactive-hover mt-xs reveal-item">
+                        <div class="step-num">02.</div>
+                        <h4 class="step-title">Estratégia</h4>
+                        <p class="step-desc">Desenho de um plano de ação claro. Focamo-nos em objetivos concretos com os meios adequados a cada contexto.</p>
+                    </div>
+                    <div class="step interactive-hover mt-sm reveal-item">
+                        <div class="step-num">03.</div>
+                        <h4 class="step-title">Execução</h4>
+                        <p class="step-desc">Implementação técnica e criativa de excelência em todas as frentes com uma atenção minuciosa aos detalhes.</p>
+                    </div>
+                    <div class="step interactive-hover mt-md reveal-item">
+                        <div class="step-num">04.</div>
+                        <h4 class="step-title">Otimização</h4>
+                        <p class="step-desc">Monitorização de dados vitais e métricas para aperfeiçoar os formatos e escalar resultados mês após mês.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Porque Guimarães -->
+        <section class="location">
+             <div class="container section-inner">
+                 <div class="grid-2-align-center">
+                     <div class="reveal-item">
+                         <h2 class="section-title">A Nossa Base:<br>Guimarães.</h2>
+                     </div>
+                     <div class="reveal-item">
+                        <p class="body-text">Escolhemos estabelecer a Novus Agency no berço de Portugal não por acaso, mas por convicção. Acreditamos no impacto da proximidade, no conhecimento aprofundado do tecido empresarial da região e na nossa incrível capacidade de entregar valor real aos parceiros ao nosso lado.</p>
+                        <p class="body-text mt-4">Mantemos o foco exclusivamente em empresas portuguesas para manter a dedicação, a velocidade de execução e a elevada qualidade em cada projeto estratégico.</p>
+                     </div>
+                 </div>
+             </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="contacto" class="cta">
+            <div class="container text-center">
+                <div class="cta-box interactive-hover reveal-item">
+                    <h2 class="cta-title">Pronto para redefinir o futuro digital?</h2>
+                    <p class="cta-subtitle">Deixe os métodos genéricos no passado. O próximo passo de crescimento sustentável da sua empresa exige uma perspetiva premium.</p>
+                    <a href="mailto:geral@novusagency.pt" class="btn btn-primary btn-lg mt-6">Iniciar Conversa</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content reveal-item">
+            <a href="#" class="logo">Novus Agency</a>
+            <div class="footer-links">
+                &copy; 2026 Novus Agency. Construído em Guimarães, Portugal.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Micro Interactions Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Reveal Animations (Intersection Observer)
+            const revealOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+            
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-revealed');
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, revealOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-item');
+            revealElements.forEach((el, index) => {
+                let delay = (index % 3) * 0.1;
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = `opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1) ${delay}s, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) ${delay}s`;
+                revealObserver.observe(el);
+            });
+
+            // 2. Interactive Mouse Spotlight Glow
+            const interactiveElements = document.querySelectorAll('.interactive-hover');
+            
+            interactiveElements.forEach(el => {
+                el.addEventListener('mousemove', e => {
+                    const rect = el.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    
+                    el.style.setProperty('--mouse-x', `${x}px`);
+                    el.style.setProperty('--mouse-y', `${y}px`);
+                });
+            });
+
+            // 3. Navbar scroll effect
+            const navbar = document.querySelector('.navbar');
+            window.addEventListener('scroll', () => {
+                if(window.scrollY > 50) {
+                    navbar.style.background = 'rgba(7, 7, 9, 0.85)';
+                    navbar.style.borderBottomColor = 'rgba(255, 255, 255, 0.15)';
+                    navbar.style.padding = '12px 0';
+                } else {
+                    navbar.style.background = 'rgba(7, 7, 9, 0.6)';
+                    navbar.style.borderBottomColor = 'rgba(255, 255, 255, 0.08)';
+                    navbar.style.padding = '16px 0';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
